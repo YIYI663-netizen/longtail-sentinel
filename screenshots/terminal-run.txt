@@ -1,0 +1,10 @@
+[ok] 14 tokens scanned, report -> reports/brief-20261206-054206.md
+# LongTail Sentinel — Solana Ecosystem Research Brief
+
+_Generated 2026-12-06 05:42:04 UTC by LongTail Sentinel (agent loop: sense → decide → report)._
+_Mode: LIVE CoinGecko API data · Solana mainnet slot at scan time: 478067540_
+
+## Alerts
+- ⚠️ JTO: 7d trend -29.75% (|x| >= 25.0%)
+
+

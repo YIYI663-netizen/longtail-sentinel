@@ -1,0 +1,14 @@
+$ python3 agent.py --once
+[ok] 14 tokens scanned, report -> reports/latest.md
+
+# LongTail Sentinel — Solana Ecosystem Research Brief
+
+Generated 2026-12-06 05:44:19 UTC by LongTail Sentinel (agent loop: sense -> decide -> report).
+Mode: LIVE CoinGecko API data - Solana mainnet slot at scan time: 478068173
+
+## Alerts
+- ALERT: JTO: 7d trend -29.75% (|x| >= 25.0%)
+
+## Watchlist: 14 tokens - top row: Solana (SOL) $58.8549 (24h +2.61%)
+## Trending pools scanned: 5 (GeckoTerminal, Solana network)
+## Provenance: every figure copied from the CoinGecko API calls listed in the brief
